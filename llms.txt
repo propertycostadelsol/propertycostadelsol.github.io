@@ -2,7 +2,7 @@
 
 > Two-bedroom, two-bathroom ground-floor apartment (80 m²) with a 12 m² private terrace, secure underground parking and storage room, in the Arenal Golf residential complex, Arroyo de la Miel, Benalmádena, Málaga, Spain. Asking price €395,000. Sold directly by the owner — no agency fees.
 
-Page: https://thamiryskearney.github.io/arenal-golf-apartment/
+Page: https://propertycostadelsol.github.io/
 Last updated: 2026-12-24
 Status: For sale (private sale, no estate agent)
 
@@ -52,5 +52,5 @@ Status: For sale (private sale, no estate agent)
 - Owner's Instagram: https://www.instagram.com/thamy_kearney/
 
 ## Photos
-- Gallery: https://thamiryskearney.github.io/arenal-golf-apartment/#gallery
-- Floor plan: https://thamiryskearney.github.io/arenal-golf-apartment/images/floor-plan.jpg
+- Gallery: https://propertycostadelsol.github.io/#gallery
+- Floor plan: https://propertycostadelsol.github.io/images/floor-plan.jpg

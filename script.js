@@ -39,3 +39,10 @@
     x0 = null;
   });
 })();
+
+// FAQ: keep only one answer open at a time (fallback for older browsers)
+document.querySelectorAll('details[name="faq"]').forEach((d, _, all) => {
+  d.addEventListener("toggle", () => {
+    if (d.open) all.forEach((o) => { if (o !== d) o.open = false; });
+  });
+});

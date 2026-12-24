@@ -2,7 +2,7 @@
 
 Plain HTML/CSS/JS. No build step, no Lovable, no dependencies.
 
-Live: https://thamiryskearney.github.io/arenal-golf-apartment/
+Live: https://propertycostadelsol.github.io/
 
 ## Changing a photo
 
