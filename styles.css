@@ -264,3 +264,50 @@ a.card:hover .arrow { color: var(--primary); }
   .hero-row { margin-top: 1.75rem; }
   .hero .wrap { padding-bottom: 4.5rem; }
 }
+
+/* Blog */
+.post-hero { background: var(--ink); color: var(--ink-fg); }
+.post-hero .wrap { padding-top: 2.5rem; padding-bottom: 3rem; }
+@media (min-width: 768px) { .post-hero .wrap { padding-top: 7.5rem; padding-bottom: 3.5rem; } }
+.crumbs { font-size: .8rem; letter-spacing: .06em; color: var(--ink-muted); }
+.crumbs a { color: var(--ink-muted); text-decoration: none; }
+.crumbs a:hover { color: var(--ink-fg); }
+.post-hero h1 { margin-top: 1.25rem; font-size: clamp(2.1rem, 4.2vw, 3.1rem); max-width: 46rem; line-height: 1.12; }
+.post-hero .lead { color: var(--ink-muted); }
+.byline { margin-top: 1.25rem; font-size: .85rem; color: var(--ink-muted); }
+.byline a { color: var(--ink-fg); }
+.article { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+.article p, .article ul, .article ol { margin-top: 1rem; }
+.article ul { list-style: disc; padding-left: 1.25rem; }
+.article ol { list-style: decimal; padding-left: 1.4rem; }
+.article li { margin: .45rem 0; }
+.article li::marker { color: var(--primary); }
+.article h2 { margin-top: 3.25rem; font-size: clamp(1.7rem, 3vw, 2.1rem); line-height: 1.2; }
+.article a { color: var(--primary); text-underline-offset: 3px; }
+.answer { font-family: var(--display); font-size: 1.45rem; line-height: 1.45; border-left: 2px solid var(--primary); padding-left: 1.25rem; margin-top: 0 !important; }
+.quick { margin-top: 2.5rem; background: var(--secondary); border-radius: var(--radius); padding: 1.5rem 1.75rem; }
+.quick h2 { margin: 0; font: 400 .75rem var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--primary); }
+.quick ul { padding-left: 1.1rem; }
+.tbl-wrap { overflow-x: auto; margin-top: 1.5rem; }
+.tbl { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 32rem; }
+.tbl th, .tbl td { text-align: left; padding: .75rem .8rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.tbl thead th { font-weight: 500; background: var(--secondary); }
+.tbl tbody th { font-weight: 500; width: 28%; }
+.flatcard { margin-top: 3.25rem; display: grid; gap: 1.25rem; align-items: center; border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; background: var(--card); }
+@media (min-width: 560px) { .flatcard { grid-template-columns: 11rem 1fr; } }
+.flatcard img { width: 100%; height: 8.5rem; object-fit: cover; border-radius: var(--radius); }
+.flatcard h3 { font-size: 1.5rem; }
+.flatcard p { margin-top: .35rem !important; color: var(--muted); font-size: .95rem; }
+.flatcard .btn-row { margin-top: .9rem; }
+.article .flatcard a.btn { text-decoration: none; }
+.article .flatcard a.btn-primary { color: var(--primary-fg); }
+.btn-line { border-color: var(--border); color: var(--fg) !important; background: transparent; }
+.btn-line:hover { border-color: var(--fg); }
+.article .faq { margin-top: 1.25rem; }
+.note { margin-top: 2.5rem !important; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 1rem; }
+.post-list { list-style: none !important; padding: 0 !important; margin: 0 !important; border-top: 1px solid var(--border); }
+.post-list li { border-bottom: 1px solid var(--border); padding: 1.5rem 0; margin: 0; }
+.post-list a { font-family: var(--display); font-size: 1.6rem; line-height: 1.25; color: var(--fg); text-decoration: none; }
+.post-list a:hover { color: var(--primary); }
+.post-list p { margin-top: .5rem; color: var(--muted); }
+/* End Blog */
