@@ -46,3 +46,12 @@ document.querySelectorAll('details[name="faq"]').forEach((d, _, all) => {
     if (d.open) all.forEach((o) => { if (o !== d) o.open = false; });
   });
 });
+
+// Language selector: open the other language at the section you are reading; close the menu on outside click
+document.querySelectorAll("a[data-lang]").forEach((a) => a.addEventListener("click", () => {
+  const cur = [...document.querySelectorAll("main section[id]")].filter((s) => s.getBoundingClientRect().top <= 120).pop();
+  a.href = a.pathname + (cur && cur.id !== "top" ? "#" + cur.id : "");
+}));
+document.addEventListener("click", (e) => {
+  document.querySelectorAll("details.lang-menu[open]").forEach((d) => { if (!d.contains(e.target)) d.open = false; });
+});

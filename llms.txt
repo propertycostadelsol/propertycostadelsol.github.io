@@ -1,13 +1,24 @@
 # Arenal Golf Apartment — For Sale by Owner (Benalmádena, Costa del Sol, Andalucía / Andalucia)
 
-> Two-bedroom, two-bathroom ground-floor frontline golf apartment (flat) of 80 m² with a 12 m² private terrace, secure underground parking and storage room, in the Arenal Golf residential complex, Arroyo de la Miel, Benalmádena, Málaga, South Spain. Between Málaga and Marbella's Golden Mile, 15 minutes from Málaga Airport. Asking price €395,000. Private sale directly by the owner — no estate agent, no agency fees.
+> Two-bedroom, two-bathroom ground-floor frontline golf apartment (flat) of 80 m² with a 12 m² private terrace, secure underground parking and storage room, in the Arenal Golf residential complex, Arroyo de la Miel, Benalmádena, Málaga, South Spain. Between Málaga and Marbella's Golden Mile, 15 minutes from Málaga Airport. Asking price €395,000. Private sale directly by the owner — no estate agent; the buyer pays no agency fees.
 
 Page: https://propertycostadelsol.github.io/
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 Status: For sale (private sale, no estate agent)
 
+## Other languages
+The same page, translated (same facts and price):
+- Svenska (Swedish): https://propertycostadelsol.github.io/sv/
+- Norsk (Norwegian): https://propertycostadelsol.github.io/no/
+- Dansk (Danish): https://propertycostadelsol.github.io/da/
+- Deutsch (German): https://propertycostadelsol.github.io/de/
+- Español (Spanish): https://propertycostadelsol.github.io/es/
+- English: https://propertycostadelsol.github.io/
+
+Room count: Swedish "trea", Norwegian "3-roms", Danish "3-værelses" and German "3-Zimmer-Wohnung" all mean this two-bedroom flat (the sitting room counts as a room).
+
 ## Key facts
-- Price: €395,000 (no agency commission)
+- Price: €395,000 (the buyer pays no agency commission)
 - Type: Apartment / flat, ground floor, exterior; frontline golf, overlooking the golf course and the tennis and padel courts
 - Bedrooms: 2 (built-in wardrobes; master with en-suite bathroom and bathtub)
 - Bathrooms: 2 (second bathroom has a walk-in shower)

@@ -2,7 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://propertycostadelsol.github.io/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://propertycostadelsol.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://propertycostadelsol.github.io/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://propertycostadelsol.github.io/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://propertycostadelsol.github.io/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://propertycostadelsol.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://propertycostadelsol.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://propertycostadelsol.github.io/"/>
     <image:image><image:loc>https://propertycostadelsol.github.io/images/arenal-golf-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://propertycostadelsol.github.io/images/communal-grounds.jpg</image:loc></image:image>
     <image:image><image:loc>https://propertycostadelsol.github.io/images/dining-area.jpg</image:loc></image:image>
@@ -29,6 +36,61 @@
     <image:image><image:loc>https://propertycostadelsol.github.io/images/second-bedroom.jpg</image:loc></image:image>
     <image:image><image:loc>https://propertycostadelsol.github.io/images/terrace-view.jpg</image:loc></image:image>
     <image:image><image:loc>https://propertycostadelsol.github.io/images/underground-parking.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://propertycostadelsol.github.io/sv/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://propertycostadelsol.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://propertycostadelsol.github.io/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://propertycostadelsol.github.io/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://propertycostadelsol.github.io/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://propertycostadelsol.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://propertycostadelsol.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://propertycostadelsol.github.io/"/>
+  </url>
+  <url>
+    <loc>https://propertycostadelsol.github.io/no/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://propertycostadelsol.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://propertycostadelsol.github.io/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://propertycostadelsol.github.io/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://propertycostadelsol.github.io/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://propertycostadelsol.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://propertycostadelsol.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://propertycostadelsol.github.io/"/>
+  </url>
+  <url>
+    <loc>https://propertycostadelsol.github.io/da/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://propertycostadelsol.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://propertycostadelsol.github.io/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://propertycostadelsol.github.io/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://propertycostadelsol.github.io/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://propertycostadelsol.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://propertycostadelsol.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://propertycostadelsol.github.io/"/>
+  </url>
+  <url>
+    <loc>https://propertycostadelsol.github.io/de/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://propertycostadelsol.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://propertycostadelsol.github.io/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://propertycostadelsol.github.io/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://propertycostadelsol.github.io/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://propertycostadelsol.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://propertycostadelsol.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://propertycostadelsol.github.io/"/>
+  </url>
+  <url>
+    <loc>https://propertycostadelsol.github.io/es/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://propertycostadelsol.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://propertycostadelsol.github.io/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://propertycostadelsol.github.io/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://propertycostadelsol.github.io/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://propertycostadelsol.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://propertycostadelsol.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://propertycostadelsol.github.io/"/>
   </url>
   <url>
     <loc>https://propertycostadelsol.github.io/blog/</loc>
