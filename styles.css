@@ -310,4 +310,7 @@ a.card:hover .arrow { color: var(--primary); }
 .post-list a { font-family: var(--display); font-size: 1.6rem; line-height: 1.25; color: var(--fg); text-decoration: none; }
 .post-list a:hover { color: var(--primary); }
 .post-list p { margin-top: .5rem; color: var(--muted); }
+.langs { margin-top: .5rem; font-size: .78rem; letter-spacing: .03em; color: var(--ink-muted); }
+.langs a { color: var(--ink-muted); text-underline-offset: 3px; }
+.langs a:hover { color: var(--ink-fg); }
 /* End Blog */
