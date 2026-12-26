@@ -332,4 +332,7 @@ a.card:hover .arrow { color: var(--primary); }
 .langs { margin-top: .5rem; font-size: .78rem; letter-spacing: .03em; color: var(--ink-muted); }
 .langs a { color: var(--ink-muted); text-underline-offset: 3px; }
 .langs a:hover { color: var(--ink-fg); }
+.tbl-wide tbody th { width: 62%; }
+.tbl-note { margin-top: .75rem !important; font-size: .85rem; color: var(--muted); }
+.related { margin-top: 1.25rem !important; font-size: .95rem; }
 /* End Blog */
